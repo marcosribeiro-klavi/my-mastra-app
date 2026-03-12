@@ -1,6 +1,6 @@
 import { Agent } from '@mastra/core/agent';
 import { Memory } from '@mastra/memory';
-import { sheetsTool } from '../tools/sheets-tool';
+import { sheetsTool } from '../tools/sheets-tool.ts';
 
 export const firstAgent = new Agent({
   id: 'first-agent',
