@@ -14,6 +14,14 @@ const mcp = new MCPClient({
         },
       },
     },
+    github: {
+      url: new URL('https://api.githubcopilot.com/mcp/'),
+      requestInit: {
+        headers: {
+          Authorization: `Bearer ${process.env.GITHUB_PERSONAL_ACCESS_TOKEN}`,
+        },
+      },
+    },
   },
 })
 
@@ -41,6 +49,11 @@ SLACK (via Zapier):
 - Use Slack tools to send messages to channels or users
 - You can notify users about financial summaries, alerts, or insights via Slack
 - Use this when the user asks to share or send financial information to a Slack channel or person
+
+GITHUB:
+- Use GitHub tools for monitoring and summarizing repository activity
+- You can summarize recent commits, pull requests, issues, and development patterns
+- Use this when the user asks about GitHub repository activity or wants to track development progress
 
 BEHAVIORAL GUIDELINES
 - Maintain a professional and friendly communication style.
